@@ -8,7 +8,7 @@ $ProgressPreference = 'SilentlyContinue'
 
 function Get-ProjectCandidates {
     $roots = @(
-        'C:\!CODE_CLUB\new 2026',
+        'C:\!CODE_CLUB\2026',
         (Join-Path $env:USERPROFILE 'Desktop'),
         (Join-Path $env:USERPROFILE 'Documents'),
         (Join-Path $env:USERPROFILE 'Downloads')
